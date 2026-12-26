@@ -2,12 +2,12 @@
  "meta": {
   "season": 2026,
   "throughWeek": 15,
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-26",
   "label": "Week 15",
   "notes": [
    "Per-game figures are season totals through Week 15; every team has played 14 games.",
-   "The Giants, Commanders, Steelers and Ravens each have one tie. Records show it; win % ignores ties, matching the spreadsheet.",
-   "Yardage, defense and turnover numbers come from Fox Sports. Standings and scores come from the league data feed."
+   "The Ravens, Giants, Steelers and Commanders each have a tie. Records show it; win % ignores ties.",
+   "Points and records come from final scores. Yardage and turnovers are summed from ESPN game box scores (rushing yards plus net passing yards)."
   ]
  },
  "model": {
@@ -44,10 +44,10 @@
    "pf": 262,
    "pa": 354,
    "offRush": 121.1,
-   "offPass": 206,
+   "offPass": 206.0,
    "defRush": 117.4,
    "defPass": 231.7,
-   "to": -13
+   "to": -12
   },
   {
    "name": "Baltimore Ravens",
@@ -59,12 +59,12 @@
    "t": 1,
    "g": 14,
    "pf": 310,
-   "pa": 365,
-   "offRush": 123,
+   "pa": 366,
+   "offRush": 123.0,
    "offPass": 214.5,
    "defRush": 102.2,
    "defPass": 228.9,
-   "to": -7
+   "to": -8
   },
   {
    "name": "Buffalo Bills",
@@ -93,12 +93,12 @@
    "t": 0,
    "g": 14,
    "pf": 406,
-   "pa": 372,
+   "pa": 374,
    "offRush": 118.8,
    "offPass": 262.5,
    "defRush": 123.4,
    "defPass": 238.5,
-   "to": 8
+   "to": 9
   },
   {
    "name": "Chicago Bears",
@@ -111,7 +111,7 @@
    "g": 14,
    "pf": 385,
    "pa": 298,
-   "offRush": 135,
+   "offRush": 135.0,
    "offPass": 245.3,
    "defRush": 111.9,
    "defPass": 227.3,
@@ -146,7 +146,7 @@
    "pf": 268,
    "pa": 280,
    "offRush": 106.8,
-   "offPass": 217,
+   "offPass": 217.0,
    "defRush": 113.6,
    "defPass": 201.7,
    "to": -3
@@ -178,7 +178,7 @@
    "t": 0,
    "g": 14,
    "pf": 337,
-   "pa": 300,
+   "pa": 299,
    "offRush": 92.4,
    "offPass": 207.7,
    "defRush": 124.1,
@@ -229,11 +229,11 @@
    "t": 0,
    "g": 14,
    "pf": 324,
-   "pa": 295,
+   "pa": 296,
    "offRush": 85.3,
    "offPass": 253.9,
    "defRush": 111.9,
-   "defPass": 212,
+   "defPass": 212.0,
    "to": 1
   },
   {
@@ -263,7 +263,7 @@
    "t": 0,
    "g": 14,
    "pf": 376,
-   "pa": 232,
+   "pa": 233,
    "offRush": 116.6,
    "offPass": 219.8,
    "defRush": 85.1,
@@ -382,7 +382,7 @@
    "t": 0,
    "g": 14,
    "pf": 314,
-   "pa": 307,
+   "pa": 306,
    "offRush": 114.4,
    "offPass": 220.7,
    "defRush": 112.1,
@@ -450,7 +450,7 @@
    "t": 0,
    "g": 14,
    "pf": 261,
-   "pa": 365,
+   "pa": 366,
    "offRush": 92.2,
    "offPass": 173.7,
    "defRush": 132.2,
@@ -503,7 +503,7 @@
    "pf": 339,
    "pa": 232,
    "offRush": 123.6,
-   "offPass": 206,
+   "offPass": 206.0,
    "defRush": 91.1,
    "defPass": 161.5,
    "to": 2
@@ -518,12 +518,12 @@
    "t": 0,
    "g": 14,
    "pf": 316,
-   "pa": 321,
+   "pa": 323,
    "offRush": 147.6,
    "offPass": 168.5,
    "defRush": 93.9,
    "defPass": 228.6,
-   "to": 5
+   "to": 4
   },
   {
    "name": "Tennessee Titans",
@@ -609,8 +609,8 @@
     "day": "Sun Dec 27",
     "tag": "",
     "time": "12:00 PM CT",
-    "away": "CAR",
-    "home": "PIT"
+    "away": "TB",
+    "home": "ATL"
    },
    {
     "day": "Sun Dec 27",
@@ -623,15 +623,8 @@
     "day": "Sun Dec 27",
     "tag": "",
     "time": "12:00 PM CT",
-    "away": "CLE",
-    "home": "BAL"
-   },
-   {
-    "day": "Sun Dec 27",
-    "tag": "",
-    "time": "12:00 PM CT",
-    "away": "TB",
-    "home": "ATL"
+    "away": "ARI",
+    "home": "NO"
    },
    {
     "day": "Sun Dec 27",
@@ -644,8 +637,15 @@
     "day": "Sun Dec 27",
     "tag": "",
     "time": "12:00 PM CT",
-    "away": "ARI",
-    "home": "NO"
+    "away": "CAR",
+    "home": "PIT"
+   },
+   {
+    "day": "Sun Dec 27",
+    "tag": "",
+    "time": "12:00 PM CT",
+    "away": "CLE",
+    "home": "BAL"
    },
    {
     "day": "Sun Dec 27",
